@@ -1,6 +1,5 @@
 # Getting Started with Syncfusion Vue Toolbar Components in Vue 3
 
-**Repository Description**  
 This project demonstrates how to integrate and use the Syncfusion Vue Toolbar component in a Vue 3 application. It explains how to install required packages, register the Toolbar component, configure toolbar items, and run the application.
 
 This sample focuses on configuring the Toolbar component using the Essential JS 2 Vue navigation package and illustrates common setup steps required for rendering the Toolbar in Vue 3.
@@ -17,7 +16,7 @@ The purpose of this project is to help developers understand how to use the Sync
 ## Prerequisites
 - Node.js  
 - Vue 3  
-- A code editor such as Visual Studio Code
+- Visual Studio Code 2022 or later
 
 ## Quick Start
 - Clone the repository
